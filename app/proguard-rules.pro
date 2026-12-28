@@ -1,0 +1,3 @@
+-keep class org.tensorflow.lite.** { *; }
+-keep class org.tensorflow.lite.gpu.** { *; }
+-keepclassmembers class ai.venice.camera.store.SidecarMeta { *; }
